@@ -1,0 +1,259 @@
+html {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(255, 255, 255);
+    padding-top: 95px;
+
+}
+
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #1c1c1c;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    padding: 10px 10px;
+    z-index: 1000;
+    
+    
+}
+
+.binicio{
+    color: #cbcbcb;
+    background-color: #1c1c1c;
+    padding: 5px;
+    border-radius: 15px;
+}
+.bxbox{
+    color: #107c10;
+    background-color: #1c1c1c;
+    padding: 5px;
+    border-radius: 15px;
+}
+.bplay{
+    color: #0066ff;
+    background-color: #1c1c1c;
+    padding: 5px;
+    border-radius: 15px;
+}
+.bnin{
+    color: #a2a2a2;
+    background-color: #1c1c1c;
+    padding: 5px;
+    border-radius: 15px;
+}
+
+
+
+span{
+    font-size: 30px;
+    padding: 10px;
+    margin: 10px;
+    font-weight: bold;
+    color: #ffffff;
+
+}
+
+h2{
+    margin:solid 10px;
+    padding: 10px;
+    font-size: 40px;
+
+
+}
+
+
+nav a {
+  font-size: 25px;
+  margin: 0 10px;
+  color: #808080;
+  text-decoration: none;
+  position: relative;
+  padding-bottom: 5px; /* ajustado para o underline ficar perto do texto */
+  transition: color 0.3s ease;
+}
+
+/* linha invisível antes do hover */
+nav a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: currentColor; /* usa a mesma cor do texto */
+  transition: width 0.3s ease;
+}
+
+/* quando passa o mouse */
+nav a:hover {
+  color: #fff; /* muda a cor do texto */
+}
+
+  nav a:hover::after {
+    width: 100%;
+  }
+  
+
+
+
+section {
+    display: inline-block;
+    padding: 35px;
+    max-width: 230px;
+    text-align: left;
+    
+
+
+}
+
+
+section img {
+    max-width: 100%;
+    height: auto;
+}
+
+    
+
+
+section img:hover{
+    transition: transform 0.3s ease;
+    transform:scale(1.2);
+}
+
+
+.b1 {
+    font-size: 17px;
+    color: rgb(0, 0, 0);
+    background-color: rgb(172, 172, 172);
+    border:none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 15px;
+    text-decoration: none;
+    
+
+}
+
+.b1:hover {
+    background-color: rgb(80, 80, 80);
+    transition: background-color 0.1s ease;
+}
+
+
+.b2 {
+    font-size: 17px;
+    color: rgb(0, 0, 0);
+    background-color: rgba(255, 238, 0, 0.848);
+    border:none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 15px;
+    
+
+}
+
+.b2:hover {
+    background-color: rgba(100, 94, 0, 0.848);
+    transition: background-color 0.1s ease;
+}
+
+
+
+
+h5{
+    display: inline-block;
+    font-size: 13px;
+    color: rgb(0, 0, 0);
+    background-color: rgb(198, 198, 198);
+    border:rgb(198, 198, 198);
+    padding: 5px 10px;
+    border-radius: 15px;
+    margin: 4px;
+    
+}
+
+.b3 {
+    font-size: 17px;
+    color: rgb(0, 0, 0);
+    background-color: rgb(30, 150, 0);
+    border:none;
+    padding: 5px 10px;
+    border-radius: 15px;
+    margin: 4px;
+    cursor: pointer;
+    
+    
+
+}
+
+.b3:hover {
+    background-color: rgb(20, 102, 0);
+    transition: background-color 0.1s ease;
+}
+
+.x{
+    background-color: rgb(0, 67, 3);
+    color:white;
+    border-radius: 30px;
+}
+.p{
+    background-color: #0145ab;
+    color:white;
+    border-radius: 30px;
+}
+.n{
+    background-color: rgb(140, 1, 1);
+    color:white;
+    border-radius: 30px;
+}
+
+
+
+@media (prefers-color-scheme: dark){
+  html{
+    background: rgb(24, 24, 24);
+    color:white;
+    }
+}
+
+ /* TELA NOTEBOOK */
+
+@media (max-width:1400px) {
+    section img {
+    max-width: 80%;
+    height: auto;
+}
+section {
+    display: inline-block;
+    padding: 5px;
+    max-width: 205px;
+    text-align: left;
+    
+}
+
+}
+
+/* TELA CELULAR */
+
+@media  (max-width: 600px)  {
+    .aaa {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
+
+
+@media (max-width: 600px) {
+    section {
+        display: block;
+        padding: 20px;
+        max-width: 80%;
+        text-align: center;
+    }
+} 
+
+
